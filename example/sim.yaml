@@ -1,0 +1,21 @@
+role: slave
+serial:
+  port: "mock://A"
+  baudRate: 9600
+  dataBits: 8
+  stopBits: 1
+  parity: none
+  slaveId: 1
+registers:
+  count: 32
+  items:
+    - index: 0
+      value: 4660
+      mode: hex
+      name: 温度
+      description: 设备环境温度，高字节在前
+    - index: 1
+      value: 22136
+      mode: ascii
+      name: 标识
+      description: 两字节ASCII标识

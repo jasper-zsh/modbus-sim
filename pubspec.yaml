@@ -1,0 +1,24 @@
+name: modbus_sim
+description: Modbus RTU simulator (master/slave) with YAML persistence.
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  yaml: ^3.1.2
+  collection: ^1.18.0
+  flutter_libserialport: ^0.4.0
+  file_saver: ^0.2.12
+  file_selector: ^1.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
